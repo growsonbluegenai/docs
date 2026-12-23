@@ -3,23 +3,12 @@ title: "Veylo Platform Changelog"
 description: "See how we are improving our platform every day."
 ---
 
-<Update label="Week of December 21, 2026" rss={{ title:"Week of December 21, 2026",description:"Sharper agents and smarter models, and a look back at 2026" }}>
+<Update label="Week of December 21, 2026" rss={{ title:"Week of December 21, 2026",description:"Sharper agents and smarter models" }}>
   **Veylo Core Platform**
 
   ## 🧠 Sharper agents, smarter models
 
   We've upgraded and retuned the models and agents that power Veylo, from the CAB through Design and Build. Expect stronger reasoning on complex requirements, more accurate first drafts, and better follow-through on long, multi-step work. Nothing to configure: every project picks up the improvements automatically, with the same experience you already know.
-
-  ## 🎁 2026, wrapped
-
-  A short look back at what this year's releases add up to:
-
-  - **Five platforms, one approach.** Tyler Application Platform, ServiceNow, PowerApps, Salesforce and custom Web applications, now on the technology stack your organization already runs.
-  - **From blueprint to backlog.** The CAB becomes Tickets and Epics, and two-way sync keeps requirements and work from drifting apart.
-  - **Start from what you have.** Feed Veylo legacy source code, or the configuration of a low-code application it didn't build, and get a blueprint of what that system actually does.
-  - **Build with a safety net.** Checkpoints and Restore, Traceability from requirement to code, separate environments from Dev to Prod, and Workspaces that keep each feature on its own branch.
-
-  Thank you to every team that built with us this year. There's a lot more coming in 2027.
 
   **In Flight (not yet shipped)**
 
@@ -32,32 +21,26 @@ description: "See how we are improving our platform every day."
   We're preparing Veylo to run in government cloud regions, another step on our path to FedRAMP High.
 </Update>
 
-<Update label="Week of December 14, 2026" rss={{ title:"Week of December 14, 2026",description:"Trust, built in: agent boundaries, human approval and our security program" }}>
+<Update label="Week of December 14, 2026" rss={{ title:"Week of December 14, 2026",description:"Trust, built in: traceability, control and accountability" }}>
   **Veylo Core Platform**
 
   ## 🔐 Trust, built in
 
-  When software runs a public program, how it was built matters as much as whether it works. Veylo makes that part of the platform:
+  Veylo is built by experts who focus exclusively on Enterprise and Public Sector work, where traceability, trust and compliance matter from day one. You can see it in how the platform works:
 
-  - **Every agent stays in its lane.** Each agent is confined to its own job. The testing agent can only control a browser, and Ask Mode can read your project but can't change it.
-  - **You have the final say.** Changes proposed by the CAB agent wait for your review, and the review records who decided and when.
-  - **Requirements can be followed end to end.** Trace them from source material through the CAB, Tickets and build, to the test that checks them.
+  - **Traceable.** Follow a requirement from its source to the test that checks it.
+  - **Controlled.** Every AI agent works only within its own job.
+  - **Accountable.** You approve proposed CAB changes, and the review records who decided and when.
 
-  We're holding ourselves to the same standard. Work is under way toward SOC 2, with ISO 27001 to follow and penetration testing of the platform as part of that program. We'll share milestones here as we reach them. See [Traceability](/traceability).
+  We expect to announce security framework compliance in the early months of the new year, and we're excited to share it with you. See [Traceability](/traceability).
 </Update>
 
-<Update label="Week of December 7, 2026" rss={{ title:"Week of December 7, 2026",description:"A closer look at two-way sync: change one Ticket, keep the whole plan current" }}>
+<Update label="Week of December 7, 2026" rss={{ title:"Week of December 7, 2026",description:"Promote changes from Dev to QA" }}>
   **Veylo for Custom Web Applications**
 
-  ## 🔗 Change one Ticket, keep the whole plan current
+  ## 🚦 Promote changes from Dev to QA
 
-  A closer look at two-way sync, which arrived in October. Requirements are connected, so a change to one rarely stays in one place. When you edit a Ticket:
-
-  - **The CAB follows.** Veylo proposes the matching update to your blueprint.
-  - **So do the Tickets around it.** If that CAB change affects other Tickets, Veylo proposes those updates too.
-  - **Finished work stays finished.** If an affected Ticket is already closed, a new **Follow Up** Ticket carries the change instead.
-
-  You review and approve before anything is updated. A detail someone adds to one Ticket on a busy afternoon reaches every part of the plan that depends on it. Available for Web projects.
+  Set up an environment pipeline for your application and promote changes from Dev to QA when they're ready. Testers work with a stable version while development carries on, and every change is reviewed before it goes any further.
 </Update>
 
 <Update label="Week of November 30, 2026" rss={{ title:"Week of November 30, 2026",description:"Traceability in practice: a Ticket for every change" }}>
@@ -67,12 +50,20 @@ description: "See how we are improving our platform every day."
 
   The first build is where an application's story starts. Then come the change requests, the bug fixes and the small tweaks someone asks for on a call, and a year later those are the hardest changes to explain. One habit prevents that: if it changes the application, it gets a Ticket.
 
-  - **Log it first.** Change request, bug fix or one-line adjustment: write down what's changing and why before the work starts.
+  - **Log it first.** Write down what's changing and why before the work starts.
   - **Build from it.** Tag the Ticket in Build Mode so the agent works from the request itself.
-  - **Carry it back to the CAB.** When a change affects what the system does, keep the CAB current with it.
+  - **Keep the CAB current.** When a change affects what the system does, the CAB should say so. On Web projects, editing a Ticket prompts the matching CAB update, along with updates to any other Tickets it affects, all for your approval.
   - **Close it, don't delete it.** A closed Ticket is your record of what was done.
 
-  Work this way and each one has a clear job. **The CAB tells you what the system does today. Tickets tell you how it got there.** New team members, auditors and the next project phase all start from the same answer. See [What are Tickets](/tickets/what-are-tickets) and [Traceability](/traceability).
+  Work this way and each one has a clear job. **The CAB tells you what the system does today. Tickets tell you how it got there.** See [What are Tickets](/tickets/what-are-tickets) and [Traceability](/traceability).
+</Update>
+
+<Update label="Week of November 23, 2026" rss={{ title:"Week of November 23, 2026",description:"Separate environments for every Web application" }}>
+  **Veylo for Custom Web Applications**
+
+  ## 🌱 Separate environments for every application
+
+  Create the environments an application needs, such as Dev, QA and Staging, so changes are built and checked away from the version people depend on.
 </Update>
 
 <Update label="Week of November 16, 2026" rss={{ title:"Week of November 16, 2026",description:"Workspaces: parallel features, each on its own branch" }}>
@@ -185,7 +176,7 @@ description: "See how we are improving our platform every day."
   We've upgraded our default models for stronger reasoning and better output.
 </Update>
 
-<Update label="Week of September 14, 2026" rss={{ title:"Week of September 14, 2026",description:"BlueGenAI is now Veylo, and environment pipelines for Web applications" }}>
+<Update label="Week of September 14, 2026" rss={{ title:"Week of September 14, 2026",description:"BlueGenAI is now Veylo" }}>
   **Veylo Core Platform**
 
   ## 🏷️ BlueGenAI is now Veylo
@@ -206,12 +197,6 @@ description: "See how we are improving our platform every day."
       src="/images/veylo-wordmark-white.svg"
     />
   </Frame>
-
-  **Veylo for Custom Web Applications**
-
-  ## 🚦 Promote changes from Dev to QA to Prod
-
-  Set up an environment pipeline for your application, such as Dev → QA → Prod, and move changes along it one stage at a time. Work is built and reviewed in a lower environment before it reaches the people who rely on production.
 </Update>
 
 <Update label="Week of September 7, 2026" rss={{ title:"Week of September 7, 2026",description:"Checkpoints and Restore, Traceability, and the version 2 gateway architecture" }}>
@@ -251,14 +236,6 @@ description: "See how we are improving our platform every day."
   ## 🧩 Full low-code component inventories
 
   The component reference pages for [TAP](/low-code/tap/build-mode/component-reference), [ServiceNow](/low-code/servicenow/build-mode/component-reference), [PowerApps](/low-code/powerapps/build-mode/component-reference), and [Salesforce](/low-code/salesforce/build-mode/component-reference) now enumerate every component the agent configures, grouped by platform area, with per-platform notes on what is applied to the environment versus specified for you to apply.
-</Update>
-
-<Update label="Week of August 24, 2026" rss={{ title:"Week of August 24, 2026",description:"Separate environments for every Web application" }}>
-  **Veylo for Custom Web Applications**
-
-  ## 🌱 Separate environments for every application
-
-  Create the environments an application needs, such as Dev, QA and Staging, so changes are built and checked away from the version people depend on.
 </Update>
 
 <Update label="Week of August 17, 2026" rss={{ title:"Week of August 17, 2026",description:"Tickets and Epics, Prototype and Build Mode, app testing, MCP integrations, project cloning, CAB editing, version history, sharing and export" }}>
